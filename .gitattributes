@@ -1,0 +1,5 @@
+* text=auto
+
+# Shell scripts and Makefile must keep LF so they run in Git Bash / WSL.
+*.sh    text eol=lf
+Makefile text eol=lf
